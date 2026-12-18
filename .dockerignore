@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.gitignore
+.env
+.env.*
+assets/models/original
+reel
+.DS_Store
+__pycache__
+*.pyc
+*.log
+npm-debug.log*
+.agents/

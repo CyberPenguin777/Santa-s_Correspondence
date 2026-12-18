@@ -1,0 +1,12 @@
+node_modules
+.next
+.git
+.env
+.env.*
+assets/models/original
+reel
+.DS_Store
+__pycache__
+*.pyc
+*.log
+.agents/
