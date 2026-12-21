@@ -4,6 +4,7 @@ node_modules
 .env
 .env.*
 assets/models/original
+docs/screenshots
 reel
 .DS_Store
 __pycache__

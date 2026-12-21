@@ -6,6 +6,16 @@ Aplicación web navideña bilingüe (`ES` / `EN`) construida con Next.js (App Ro
 - **Servicio de datos:** Cloud Firestore (modo Native, base `(default)`, colección `cartas_santa`)
 - **IA generativa:** Gemini (`gemini-3.7-flash`) mediante Vertex AI con Application Default Credentials (ADC)
 
+## Capturas
+
+| Inicio | Buzón de cartas recientes |
+| :---: | :---: |
+| ![Inicio](docs/screenshots/inicio.webp) | ![Buzón de cartas recientes](docs/screenshots/buzon.webp) |
+
+| Carta abierta | Acerca de |
+| :---: | :---: |
+| ![Carta abierta](docs/screenshots/carta-buzon.webp) | ![Acerca de](docs/screenshots/acerca-de.webp) |
+
 ## `SANTA_SYSTEM_PROMPT`
 
 Español (`es`):
